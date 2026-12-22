@@ -2,36 +2,28 @@
 
 # Otto Mulari
 
-**FE/UX developer**
-
 <img
   alt="FE/UX Developer. React, TypeScript, Bash, Native. Building GoBirdie."
   src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=2800&pause=900&color=7C3AED&center=true&vCenter=true&width=620&height=48&lines=FE%2FUX+Developer;React%2C+TypeScript%2C+Bash%2C+Native;Building+GoBirdie"
 />
 
-[ottomulari.tech](https://ottomulari.tech) - [GoBirdie](https://gobirdieapp.com) - [LinkedIn](https://www.linkedin.com/in/otto-oliver-mulari)
+<a href="https://ottomulari.tech"><img alt="ottomulari.tech" src="https://img.shields.io/badge/ottomulari.tech-7C3AED?style=for-the-badge" /></a>
+<a href="https://gobirdieapp.com"><img alt="GoBirdie" src="https://img.shields.io/badge/GoBirdie-111827?style=for-the-badge" /></a>
+<a href="https://www.linkedin.com/in/otto-oliver-mulari"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" /></a>
 
 </div>
 
-I build native interfaces that stay out of the way, and the small tools that get those apps running.
-
-Right now that is **GoBirdie**: a golf caddie that takes a raw distance, live conditions, and a player's own club profile, then returns a plays-like number and one club. Classical mechanics on device. No cloud inference.
-
-## Currently
-
-- Shipping **GoBirdie Release 01** — Expo / React Native UI, Sim engine, Anchor pipeline, CLI tools.
-
-## Stack
+Web and native interfaces approached by custom solutions and the small tools that get those apps running.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,react,bash,nodejs,git,github&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,react,bash,nodejs,git,github" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Creact%2Cbash%2Cnodejs%2Cgit%2Cgithub&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Creact%2Cbash%2Cnodejs%2Cgit%2Cgithub&theme=light" />
     <img alt="TypeScript, React, Bash, Node.js, Git, GitHub" src="https://skillicons.dev/icons?i=ts,react,bash,nodejs,git,github" />
   </picture>
 </p>
 
-## Contribution graph
+## Activity
 
 <p align="center">
   <picture>
