@@ -1,7 +1,5 @@
 <div align="center">
 
-# Web & native interfaces
-
 <img
   alt="FE/UX Developer. React, TypeScript, Bash, Native. Building GoBirdie."
   src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=2800&pause=900&color=7C3AED&center=true&vCenter=true&width=620&height=48&lines=FE%2FUX+Developer;React%2C+TypeScript%2C+Bash%2C+Native;Building+GoBirdie"
